@@ -1,7 +1,8 @@
 Currently adds just one weapon, the Silver PP7.
 
 Recipe:
-(image to be added)
+
+[[/images/recipe/silver_pp7.png|Silver PP7 Recipe]]
 
 - 6 Netherite Ingots
 - 2 Enchanted Books of Mending
